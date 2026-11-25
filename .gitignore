@@ -6,6 +6,8 @@
 FromKubaForOmniFold/
 OmniFold/
 UnfoldRho/
+doc/my style
+doc/talks
 # get rid of large data files
 UnfoldJpsiMid/TTT*
 UnfoldJpsiMid/TTTT.LHC25g15.kCohJpsiToMu.HY639424.root
