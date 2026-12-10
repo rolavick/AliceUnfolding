@@ -5,7 +5,6 @@
 # Roman's local folders to be ignored
 FromKubaForOmniFold/
 OmniFold/
-UnfoldRho/
 doc/my style
 doc/talks
 # get rid of large data files
@@ -16,3 +15,6 @@ UnfoldJpsiMid/weights/*
 # jupyter's folder
 UnfoldJpsiMid/.ipynb_checkpoints
 UnfoldJpsiMid/log_*
+# rho: track only the notebook (data, weights, logs, outputs stay local)
+UnfoldRho/*
+!UnfoldRho/UnfoldRho.ipynb
