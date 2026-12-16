@@ -18,6 +18,7 @@ UnfoldJpsiMid/log_*
 # rho: track only the notebook (data, weights, logs, outputs stay local)
 UnfoldRho/*
 !UnfoldRho/UnfoldRho.ipynb
+!UnfoldRho/README.md
 # figures produced by the notebooks (any folder)
 fig/
 figs/
